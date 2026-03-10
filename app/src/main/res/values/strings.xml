@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">EcoStayRetreat</string>
+    <string name="welcome_to_ecoStay">Welcome to EcoStay Retreat</string>
+    <string name="ecoStay_logo">EcoStay Retreat Logo</string>
+    <string name="register">Register</string>
+    <string name="login">Login</string>
+    <string-array name="room_types">
+        <item>All Rooms</item>
+        <item>Mountain-View Cabin</item>
+        <item>Eco-Pod</item>
+        <item>Deluxe Room</item>
+        <item>Family Suite</item>
+        <item>Standard Room</item>
+    </string-array>
+</resources>

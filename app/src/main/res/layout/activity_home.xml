@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainHome"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/home_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#22FFFFFF"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Room Booking -->
+        <Button
+            android:id="@+id/btnBookingRooms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/ecoGreen"
+            android:elevation="4dp"
+            android:text="Book Eco-Friendly Rooms"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+        <!-- Activity Reservation -->
+        <Button
+            android:id="@+id/btnReserveActivities"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/ecoGreen"
+            android:elevation="4dp"
+            android:text="Reserve Eco-Activities"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+        <!-- Local Nature & Resort Info -->
+        <Button
+            android:id="@+id/btnLocalInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/ecoGreen"
+            android:elevation="4dp"
+            android:text="Local Nature  Eco Info"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+        <!-- Edit Profile -->
+        <Button
+            android:id="@+id/btnEditProfile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/ecoGreen"
+            android:elevation="4dp"
+            android:text="Edit Profile"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+        <!-- Booking Details -->
+        <Button
+            android:id="@+id/btnBookingDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/ecoGreen"
+            android:elevation="4dp"
+            android:text="View Booking Details"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+</ScrollView>
